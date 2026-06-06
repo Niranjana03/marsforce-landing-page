@@ -1,158 +1,161 @@
-\# MarsForce Landing Page
+# MarsForce Landing Page
 
+A responsive React.js landing page developed from the provided Figma design. The project includes a video hero section, animated feature cards, responsive navigation, and footer components.
 
+## Tech Stack
 
-A responsive landing page developed using React.js based on the provided Figma design.
+- React.js
+- Vite that provides faster development and better performance
+- SCSS was used to make styling more organized, reusable, and maintainable compared to regular CSS.
+- Framer Motion is used for animations
 
+## Features
 
+- Responsive Navbar
+- Video Background Hero Section
+- Scroll Reveal Animation
+- Feature Cards Section
+- Responsive Footer
+- Mobile, Tablet, and Desktop Support
 
-\## Technologies Used
+---
 
+## Project Setup
 
-
-\- React.js
-
-\- SCSS was used to make styling more organized, reusable, and maintainable compared to regular CSS.
-
-\- Framer Motion used for animations.
-
-\- Vite that provides faster development and better performance
-
-
-
-\## Features
-
-
-
-\- Responsive Navigation Bar
-
-\- Video Background Hero Section
-
-\- Feature Cards Section
-
-\- Scroll Reveal Animation
-
-\- Responsive Footer
-
-\- Mobile, Tablet, and Desktop Support
-
-\- Modern UI matching the Figma Design
-
-
-
-\## Installation
-
-
-
-Clone the repository:
-
-
+### Clone the Repository
 
 ```bash
-
-git clone <repository-link>
-
+git clone https://github.com/Niranjana03/marsforce-landing-page.git
 ```
 
-
-
-Navigate to the project folder:
-
-
+### Navigate to the Project Folder
 
 ```bash
-
 cd marsforce-landing-page
-
 ```
 
-
-
-Install dependencies:
-
-
+### Install Dependencies
 
 ```bash
-
 npm install
-
 ```
 
-
-
-Run the project:
-
-
+### Run Development Server
 
 ```bash
-
 npm run dev
-
 ```
 
+## GitHub Repository Setup
 
-
-Build for production:
-
-
+### Initialize Git
 
 ```bash
-
-npm run build
-
+git init
 ```
 
+### Add Project Files
 
+```bash
+git add .
+```
 
-\## Project Structure
+### Commit Changes
 
+```bash
+git commit -m "Initial Commit"
+```
 
+### Connect GitHub Repository
+
+```bash
+git remote add origin https://github.com/Niranjana03/marsforce-landing-page.git
+```
+
+### Rename Branch
+
+```bash
+git branch -M main
+```
+
+### Push Code to GitHub
+
+```bash
+git push -u origin main
+```
+
+---
+
+## Vercel Deployment
+
+### 1. Login to Vercel
+
+Visit:
+
+https://vercel.com
+
+Sign in using your GitHub account.
+
+### 2. Import Repository
+
+- Click **Add New Project**
+- Select **marsforce-landing-page**
+- Click **Import**
+
+### 3. Configure Project
+
+Vercel automatically detects:
 
 ```text
-
-src
-
-├── assets
-
-├── components
-
-│   ├── Navbar
-
-│   ├── Hero
-
-│   ├── FeatureCards
-
-│   └── Footer
-
-├── App.jsx
-
-├── App.css
-
-└── main.jsx
-
+Framework Preset: Vite
+Build Command: npm run build
+Output Directory: dist
 ```
 
+### 4. Deploy
 
+Click **Deploy**.
 
-\## Responsive Design
+After deployment, Vercel generates a live URL.
 
+Example:
 
+```text
+https://marsforce-landing-page.vercel.app
+```
+
+---
+
+## Project Structure
+
+```text
+src
+│
+├── assets
+│
+├── components
+│   ├── Navbar
+│   ├── Hero
+│   ├── FeatureCards
+│   └── Footer
+│
+├── App.jsx
+├── App.css
+└── main.jsx
+```
+
+---
+
+## Animation
+
+Feature cards are animated using Framer Motion with a swipe-down reveal effect when they enter the viewport during scrolling.
+
+---
+
+## Responsive Design
 
 The application is optimized for:
 
-
-
-\- Desktop
-
-\- Tablet
-
-\- Mobile
-
-
-
-\## Animation
-
-
-
-Feature cards reveal with a smooth scroll animation using Framer Motion.
-
+- Desktop
+- Tablet
+- Mobile
