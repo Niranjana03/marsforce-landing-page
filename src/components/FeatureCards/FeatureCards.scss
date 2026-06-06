@@ -1,0 +1,145 @@
+
+.FeatureSection {
+  padding: 80px;
+  background: #f8f8f8;
+  overflow: visible;
+}
+
+.FeatureHeader {
+  margin-bottom: 48px;
+}
+
+.FeatureLeft {
+  max-width: 560px;
+
+  .FeatureTag {
+    font-family: "Poppins", sans-serif;
+    color: #017301;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+  }
+
+  h2 {
+    margin-top: 20px;
+    font-size: 40px;
+    font-weight: 700;
+    line-height: 1.2;
+    font-family: "Bricolage Grotesque", sans-serif;
+    color: #111;
+  }
+
+  p {
+    font-family: "Poppins", sans-serif;
+    margin-top: 20px;
+    line-height: 1.7;
+    color: #444;
+  }
+}
+
+
+.FeatureCardsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  align-items: start;      
+  overflow: visible;      
+}
+
+
+.FeatureCard {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 16px;
+  padding: 28px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;    
+  box-sizing: border-box;
+
+  transition: box-shadow 0.25s ease, transform 0.25s ease;
+  &:hover {
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+    transform: translateY(-4px);
+  }
+
+  .FeatureIconWrapper {
+    width: 44px;
+    height: 50px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+
+  .FeatureIcon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+  }
+
+  h3 {
+    font-family: "Poppins", sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #6E6E6E;
+    margin: 0;
+  }
+
+  p {
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    line-height: 1.75;
+    color: #3E3E3E;
+    margin: 0;
+  }
+}
+
+/* Tablet (≤ 1100px) */
+@media (max-width: 1100px) {
+  .FeatureSection {
+    padding: 60px 40px;
+  }
+
+  .FeatureCardsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+}
+
+/* Mobile (≤ 768px) */
+@media (max-width: 768px) {
+  .FeatureSection {
+    padding: 50px 20px;
+  }
+
+  .FeatureHeader {
+    margin-bottom: 32px;
+    text-align: center;
+  }
+
+  .FeatureLeft {
+    max-width: 100%;
+
+    h2 {
+      font-size: 30px;
+    }
+  }
+
+  .FeatureCardsGrid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+/* Small Mobile (≤ 480px) */
+@media (max-width: 480px) {
+  .FeatureLeft h2 {
+    font-size: 26px;
+  }
+
+  .FeatureCard {
+    padding: 20px;
+  }
+}

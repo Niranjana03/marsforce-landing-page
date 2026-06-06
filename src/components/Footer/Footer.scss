@@ -1,0 +1,111 @@
+.Footer {
+  background: #222222;
+  padding: 24px 40px;
+}
+
+.FooterContainer {
+  display: flex;
+ justify-content: space-evenly;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+.FooterBrand {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.FooterLogo {
+  width: 110px;
+  height: auto;
+}
+
+.SocialIcons {
+  display: flex;
+  gap: 8px;
+
+  img {
+    width: 22px;
+    height: 22px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+
+    &:hover {
+      transform: translateY(-2px);
+    }
+  }
+}
+
+.FooterColumn {
+  h3 {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    font-family: "Inter", sans-serif;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  li {
+    font-family: "Poppins", sans-serif;
+    color: #ffffff;
+    opacity: 0.85;
+    margin-bottom: 4px;
+    cursor: pointer;
+    font-size: 12px;
+    line-height: 1.5;
+
+    &:hover {
+      opacity: 1;
+    }
+  }
+}
+
+/*  Tablet  */
+@media (max-width: 992px) {
+  .FooterContainer {
+    gap: 30px;
+  }
+}
+
+/*  Mobile  */
+@media (max-width: 768px) {
+  .Footer {
+    padding: 30px 20px;
+  }
+
+  .FooterContainer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
+  }
+
+  .FooterBrand {
+    width: 100%;
+  }
+
+  .FooterColumn {
+    width: 100%;
+  }
+}
+
+/*  Small Mobile  */
+@media (max-width: 480px) {
+  .FooterLogo {
+    width: 90px;
+  }
+
+  .FooterColumn h3 {
+    font-size: 16px;
+  }
+
+  .FooterColumn li {
+    font-size: 11px;
+  }
+}
